@@ -1,0 +1,6 @@
+{
+  "name": "AI Hook Master",
+  "description": "Generate viral hook lists and full-length short-form videos scripts tuned to TikTok, Instagram Reels, and YouTube Shorts algorithms.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
